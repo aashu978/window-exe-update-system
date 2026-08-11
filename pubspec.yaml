@@ -1,0 +1,27 @@
+name: myapp
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+#version: 2.0.0+2
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cloud_firestore: ^5.0.0      # Read the update manifest document
+  firebase_core: ^3.0.0        # Required to initialize any Firebase service
+  dio: ^5.4.0                  # HTTP client, used here for downloading with progress
+  package_info_plus: ^8.0.0    # Reads current app version at runtime
+  path_provider: ^2.1.0        # Finds correct OS folders (AppData etc.)
+  crypto: ^3.0.3
+  device_info_plus: ^12.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
